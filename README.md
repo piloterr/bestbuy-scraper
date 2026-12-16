@@ -16,9 +16,9 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Best Buy Product API](#best-buy-product-api) | `/v2/bestbuy/product` | 2 | Get a Best Buy US or Canada product page |
-| [Best Buy Reviews API](#best-buy-reviews-api) | `/v2/bestbuy/product/reviews` | 2 | Get customer reviews for a Best Buy product URL |
-| [Best Buy Search API](#best-buy-search-api) | `/v2/bestbuy/search` | 2 | Search Best Buy US or Canada by keyword or search URL. Returns product listings with price, rating and pagination via browser rendering. |
+| [Best Buy Product API](#best-buy-product-api) | `/v2/bestbuy/product` | 200 | Get a Best Buy US or Canada product page |
+| [Best Buy Reviews API](#best-buy-reviews-api) | `/v2/bestbuy/product/reviews` | 200 | Get customer reviews for a Best Buy product URL |
+| [Best Buy Search API](#best-buy-search-api) | `/v2/bestbuy/search` | 200 | Search Best Buy US or Canada by keyword or search URL. Returns product listings with price, rating and pagination via browser rendering. |
 
 ## Table of contents
 
@@ -52,7 +52,7 @@ pip install requests        # Python
 
 Get a Best Buy US or Canada product page: title, price, brand, stock, images, categories and specs via browser rendering.
 
-`GET | POST https://api.piloterr.com/v2/bestbuy/product` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/bestbuy/product` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -183,7 +183,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Get customer reviews for a Best Buy product URL: rating, review text, author, photos and pagination.
 
-`GET | POST https://api.piloterr.com/v2/bestbuy/product/reviews` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/bestbuy/product/reviews` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -344,7 +344,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Best Buy US or Canada by keyword or search URL. Returns product listings with price, rating and pagination via browser rendering.
 
-`GET | POST https://api.piloterr.com/v2/bestbuy/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/bestbuy/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -519,7 +519,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/bestbuy/product` **2**, `/v2/bestbuy/product/reviews` **2**, `/v2/bestbuy/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/bestbuy/product` **200**, `/v2/bestbuy/product/reviews` **200**, `/v2/bestbuy/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Best Buy API return?
 
