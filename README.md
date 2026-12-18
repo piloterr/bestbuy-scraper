@@ -8,17 +8,17 @@
 
 The **Piloterr Best Buy Scraper API** lets you extract public data from Best Buy as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Best Buy Product API** — Get a Best Buy US or Canada product page: title, price, brand, stock, images, categories and specs via browser rendering.
+- **Best Buy Product API** — Best Buy product API: get a Best Buy US or Canada product page from its URL, with title, price, brand, stock, images, categories and specs.
 - **Best Buy Reviews API** — Get customer reviews for a Best Buy product URL: rating, review text, author, photos and pagination.
-- **Best Buy Search API** — Search Best Buy US or Canada by keyword or search URL.
+- **Best Buy Search API** — Best Buy search API: search Best Buy US or Canada by keyword or search URL, with product price, rating, images and pagination.
 
 Use it for price monitoring, assortment tracking, competitor analysis, product research or catalog enrichment.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Best Buy Product API](#best-buy-product-api) | `/v2/bestbuy/product` | 200 | Get a Best Buy US or Canada product page |
+| [Best Buy Product API](#best-buy-product-api) | `/v2/bestbuy/product` | 200 | Best Buy product API |
 | [Best Buy Reviews API](#best-buy-reviews-api) | `/v2/bestbuy/product/reviews` | 200 | Get customer reviews for a Best Buy product URL |
-| [Best Buy Search API](#best-buy-search-api) | `/v2/bestbuy/search` | 200 | Search Best Buy US or Canada by keyword or search URL. Returns product listings with price, rating and pagination via browser rendering. |
+| [Best Buy Search API](#best-buy-search-api) | `/v2/bestbuy/search` | 200 | Best Buy search API |
 
 ## Table of contents
 
@@ -50,7 +50,7 @@ pip install requests        # Python
 
 ## Best Buy Product API
 
-Get a Best Buy US or Canada product page: title, price, brand, stock, images, categories and specs via browser rendering.
+Best Buy product API: get a Best Buy US or Canada product page from its URL, with title, price, brand, stock, images, categories and specs.
 
 `GET | POST https://api.piloterr.com/v2/bestbuy/product` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -342,7 +342,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Best Buy Search API
 
-Search Best Buy US or Canada by keyword or search URL. Returns product listings with price, rating and pagination via browser rendering.
+Best Buy search API: search Best Buy US or Canada by keyword or search URL, with product price, rating, images and pagination.
 
 `GET | POST https://api.piloterr.com/v2/bestbuy/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
